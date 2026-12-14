@@ -1,0 +1,9 @@
+Card Serial: T-01
+
+User Story:
+As a: Donor
+I want to: register as a blood donor
+So that: I can become part of the donation system
+
+Acceptance Criteria:
+Unique Donor ID generated and registration confirmation shown
