@@ -1,6 +1,4 @@
-Implemented Features:
-Allows a donor to register into the Blood Donation Management System.
-===
+# T-02: Donor Login
 
-# Generates a unique Donor ID and shows registration confirmation.
+# Allows a donor to log in with valid credentials to access their dashboard, while invalid credentials show an error.
 

@@ -1,0 +1,9 @@
+Card Serial: T-02
+
+User Story:
+As a: Donor
+I want to: log in to my account
+So that: only I can access my account
+
+Acceptance Criteria:
+Valid credentials open my dashboard; wrong ones show an error
